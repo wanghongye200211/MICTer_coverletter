@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f6f8fc">
   <title>MICTer · Manifold-Informed Critical Transition Decipherer</title>
   <link rel="icon" href="assets/favicon.svg?v=f3c00a15ccfc" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261130">
+  <link rel="stylesheet" href="styles.css?v=20261130-2">
+  <link rel="stylesheet" href="framework.css?v=20261130-2">
   <script src="data-endoderm.js?v=20261127" defer></script>
   <script src="data.js?v=20261127" defer></script>
   <script src="data-emt-met.js?v=20261127" defer></script>
@@ -16,7 +17,7 @@
   <script src="dataset-config.js?v=20261127" defer></script>
   <script src="interactive.js?v=20261127" defer></script>
   <script src="figure-config.js?v=20261130" defer></script>
-  <script src="script.js?v=20261130" defer></script>
+  <script src="script.js?v=20261130-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,40 +40,68 @@
   </header>
 
   <main id="main">
-    <section class="hero section-inner" id="overview" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">MICTer</h1>
-        <h2>Locate when cell states change.</h2>
-        <p>Continuous dynamics, candidate transition windows and molecular readouts across five time series.</p>
-        <div class="button-row">
-          <a class="button" href="#evidence">Explore results <span aria-hidden="true">→</span></a>
-          <a class="button secondary" href="#figures">View full figures <span aria-hidden="true">↗</span></a>
+    <section class="overview-hero section-inner" id="overview" aria-labelledby="hero-title">
+      <div class="overview-copy">
+        <p class="overview-name">MICTer</p>
+        <h1 id="hero-title">Locate when cell states change.</h1>
+        <p class="overview-summary">Continuous dynamics, candidate transition windows and molecular readouts across five time series.</p>
+        <div class="overview-actions">
+          <a class="overview-primary" href="#evidence">Explore results</a>
+          <a class="overview-link" href="#figures">View full figures</a>
         </div>
       </div>
-      <figure class="hero-result">
+      <figure class="overview-plate">
         <button class="open-figure" type="button" data-figure="figure1" aria-label="Enlarge Figure 1, overview of the MICTer framework">
           <img src="assets/figures/figure1.webp" width="2597" height="2800" alt="Overview of the MICTer framework, from manifold representation to transition scoring and downstream analysis" fetchpriority="high">
-          <span class="figure-expand" aria-hidden="true">↗</span>
+          <span class="overview-figure-caption" aria-hidden="true">
+            <span><strong>Figure 1</strong> · Overview of the MICTer framework</span>
+            <span class="overview-enlarge">Enlarge</span>
+          </span>
         </button>
       </figure>
     </section>
 
-    <section class="section-inner" id="model" aria-labelledby="model-title">
-      <div class="workflow">
-        <div>
-          <h2 id="model-title">From cell states to transition windows.</h2>
-          <ol class="workflow-path">
-            <li>Cell-state representation</li>
-            <li>Continuous dynamics</li>
-            <li>Transition windows</li>
-          </ol>
-        </div>
-        <figure class="workflow-figure">
-          <button class="open-figure" type="button" data-figure="figure1" aria-label="Enlarge Figure 1, overview of the MICTer framework">
-            <img src="assets/figures/figure1.webp" loading="lazy" width="2597" height="2800" alt="MICTer framework from manifold representation and potential-driven dynamics to transition scoring and downstream analysis">
-            <span class="figure-expand" aria-hidden="true">↗</span>
+    <section class="framework section-inner" id="model" aria-labelledby="model-title">
+      <header class="framework-header">
+        <h2 id="model-title">From cell states to transition windows</h2>
+        <button class="open-figure framework-open" type="button" data-figure="figure1">Open full Figure 1</button>
+      </header>
+      <div class="framework-panels">
+        <figure class="framework-panel">
+          <button class="open-figure" type="button" data-figure="figure1" data-panel="a" aria-label="Enlarge Figure 1a, manifold representation">
+            <img src="assets/figures/figure1a.webp" width="1832" height="1308" alt="Manifold potential landscape and the manifold-informed autoencoder" loading="lazy">
           </button>
-          <figcaption>Figure 1 · Overview of the MICTer framework</figcaption>
+          <figcaption>
+            <h3>Manifold representation</h3>
+            <p>A manifold-informed autoencoder embeds expression snapshots on a low-dimensional transition manifold.</p>
+          </figcaption>
+        </figure>
+        <figure class="framework-panel">
+          <button class="open-figure" type="button" data-figure="figure1" data-panel="b" aria-label="Enlarge Figure 1b, potential-driven transport">
+            <img src="assets/figures/figure1b.webp" width="1716" height="1308" alt="Potential-driven transport equations and the four training-loss diagrams" loading="lazy">
+          </button>
+          <figcaption>
+            <h3>Potential-driven transport</h3>
+            <p>A time-varying potential guides population transport in latent space alongside growth.</p>
+          </figcaption>
+        </figure>
+        <figure class="framework-panel framework-panel-wide">
+          <button class="open-figure" type="button" data-figure="figure1" data-panel="c" aria-label="Enlarge Figure 1c, critical-transition scoring">
+            <img src="assets/figures/figure1c.webp" width="2200" height="887" alt="Fixed-state potential change and dynamical activity combine into the transition score" loading="lazy">
+          </button>
+          <figcaption>
+            <h3>Critical-transition scoring</h3>
+            <p>Potential change at fixed cell states and dynamical activity are combined to locate candidate transition windows.</p>
+          </figcaption>
+        </figure>
+        <figure class="framework-panel framework-panel-wide">
+          <button class="open-figure" type="button" data-figure="figure1" data-panel="d" aria-label="Enlarge Figure 1d, downstream analysis">
+            <img src="assets/figures/figure1d.webp" width="2200" height="658" alt="Trajectory reconstruction, candidate driver genes, in silico perturbation and cell–cell communication" loading="lazy">
+          </button>
+          <figcaption>
+            <h3>Downstream analysis</h3>
+            <p>Reconstructed trajectories support candidate-gene ranking, in silico perturbations and cell–cell communication analysis.</p>
+          </figcaption>
         </figure>
       </div>
     </section>

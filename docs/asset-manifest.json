@@ -28,7 +28,13 @@
       "pdf_source": "../投稿/figures/figure1_11.30.pdf",
       "pdf_source_sha256": "8fda540849577dcd26f8b288bc04108ce1a0736cfae1cb8c81dd6184cb700066",
       "preview": "assets/figures/figure1.webp",
-      "pdf": "assets/pdfs/figure1.pdf"
+      "pdf": "assets/pdfs/figure1.pdf",
+      "panels": [
+        {"preview": "assets/figures/figure1a.webp", "crop": [20, 14, 1852, 1322]},
+        {"preview": "assets/figures/figure1b.webp", "crop": [1857, 14, 3573, 1322]},
+        {"preview": "assets/figures/figure1c.webp", "crop": [20, 1327, 3573, 2760]},
+        {"preview": "assets/figures/figure1d.webp", "crop": [20, 2758, 3573, 3821]}
+      ]
     },
     {
       "figure": "Figure 2",

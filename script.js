@@ -105,18 +105,23 @@
     figureViewport.scrollTo(0, 0);
   }
 
-  function openFigure(id) {
+  function openFigure(id, panelButton = null) {
     if (id) selectFigure(id);
-    $('#dialog-title').textContent = `${selectedFigure.label} · ${selectedFigure.title}`;
-    $('#dialog-image').src = selectedFigure.image;
-    $('#dialog-image').alt = `${selectedFigure.label}: ${selectedFigure.title}`;
+    const panelImage = panelButton?.querySelector('img');
+    const label = selectedFigure.label + (panelButton?.dataset.panel || '');
+    const title = panelButton ? panelButton.closest('figure').querySelector('h3').textContent : selectedFigure.title;
+    $('#dialog-title').textContent = `${label} · ${title}`;
+    $('#dialog-image').src = panelImage?.getAttribute('src') || selectedFigure.image;
+    $('#dialog-image').alt = panelImage?.alt || `${label}: ${title}`;
     if (!figureDialog.open) figureDialog.showModal();
     setFigureZoom(false);
     document.body.style.overflow = 'hidden';
   }
   $('.figure-image-button').addEventListener('click', () => openFigure());
   $('#enlarge-figure').addEventListener('click', () => openFigure());
-  document.querySelectorAll('.open-figure').forEach((button) => button.addEventListener('click', () => openFigure(button.dataset.figure)));
+  document.querySelectorAll('.open-figure').forEach((button) => {
+    button.addEventListener('click', () => openFigure(button.dataset.figure, button.dataset.panel ? button : null));
+  });
   document.querySelectorAll('[data-select-figure]').forEach((link) => link.addEventListener('click', () => selectFigure(link.dataset.selectFigure)));
   zoomButton.addEventListener('click', () => setFigureZoom(!figureViewport.classList.contains('is-zoomed')));
   $('#close-dialog').addEventListener('click', () => figureDialog.close());
