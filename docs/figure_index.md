@@ -1,9 +1,10 @@
 # Figure index
 
-The web previews and downloadable PDFs come from the 13 November 2026 manuscript figure export. The [asset manifest](asset-manifest.json) records the sources and checksums. The interactive caches have their own update history.
+Figure 1 uses the 30 November 2026 submission export. Figures 2–6 use the 13 November 2026 manuscript figure export. The [asset manifest](asset-manifest.json) records the sources and checksums. The interactive caches have their own update history.
 
 | Figure | Subject | Preview | Full size | Interactive cache |
 | --- | --- | --- | --- | --- |
+| Figure 1 | MICTer framework | [Preview](../assets/figures/figure1.webp) | [PDF](../assets/pdfs/figure1.pdf) | — |
 | Figure 2 | Endoderm | [Preview](../assets/figures/figure2.webp) | [PDF](../assets/pdfs/figure2.pdf) | [`data-endoderm.js`](../data-endoderm.js) |
 | Figure 3 | Targeted iPSC | [Preview](../assets/figures/figure3.webp) | [PDF](../assets/pdfs/figure3.pdf) | [`data.js`](../data.js) |
 | Figure 4 | EMT and MET | [Preview](../assets/figures/figure4.webp) | [PDF](../assets/pdfs/figure4.pdf) | [`data-emt-met.js`](../data-emt-met.js) |

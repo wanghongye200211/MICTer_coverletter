@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f6f8fc">
   <title>MICTer · Manifold-Informed Critical Transition Decipherer</title>
   <link rel="icon" href="assets/favicon.svg?v=f3c00a15ccfc" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=8426379c379e">
+  <link rel="stylesheet" href="styles.css?v=20261130">
   <script src="data-endoderm.js?v=20261127" defer></script>
   <script src="data.js?v=20261127" defer></script>
   <script src="data-emt-met.js?v=20261127" defer></script>
@@ -15,8 +15,8 @@
   <script src="data-cardiac.js?v=20261127" defer></script>
   <script src="dataset-config.js?v=20261127" defer></script>
   <script src="interactive.js?v=20261127" defer></script>
-  <script src="figure-config.js?v=20261127" defer></script>
-  <script src="script.js?v=20261127" defer></script>
+  <script src="figure-config.js?v=20261130" defer></script>
+  <script src="script.js?v=20261130" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -59,12 +59,21 @@
 
     <section class="section-inner" id="model" aria-labelledby="model-title">
       <div class="workflow">
-        <h2 id="model-title">From cell states to transition windows.</h2>
-        <ol class="workflow-path">
-          <li>Cell-state representation</li>
-          <li>Continuous dynamics</li>
-          <li>Transition windows</li>
-        </ol>
+        <div>
+          <h2 id="model-title">From cell states to transition windows.</h2>
+          <ol class="workflow-path">
+            <li>Cell-state representation</li>
+            <li>Continuous dynamics</li>
+            <li>Transition windows</li>
+          </ol>
+        </div>
+        <figure class="workflow-figure">
+          <button class="open-figure" type="button" data-figure="figure1" aria-label="Enlarge Figure 1, overview of the MICTer framework">
+            <img src="assets/figures/figure1.webp" loading="lazy" width="2597" height="2800" alt="MICTer framework from manifold representation and potential-driven dynamics to transition scoring and downstream analysis">
+            <span class="figure-expand" aria-hidden="true">↗</span>
+          </button>
+          <figcaption>Figure 1 · Overview of the MICTer framework</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -181,16 +190,16 @@
       <h2 id="figures-title">Manuscript figures</h2>
       <div class="figure-browser">
         <div id="figure-tabs" class="tab-list" role="tablist" aria-label="Manuscript figure selection"></div>
-        <article id="figure-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-figure2">
+        <article id="figure-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-figure1">
           <header class="figure-header">
-            <h3 id="figure-title">Figure 2 · MICTer reconstructs endoderm differentiation and localizes a candidate critical-transition window</h3>
+            <h3 id="figure-title">Figure 1 · Overview of the MICTer framework</h3>
             <div class="button-row">
               <button id="enlarge-figure" class="button secondary" type="button">Enlarge <span aria-hidden="true">↗</span></button>
-              <a id="figure-pdf" class="button" href="assets/pdfs/figure2.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+              <a id="figure-pdf" class="button" href="assets/pdfs/figure1.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
             </div>
           </header>
           <button class="figure-image-button" type="button" aria-label="Enlarge selected figure">
-            <img id="figure-image" src="assets/figures/figure2.webp" loading="lazy" alt="MICTer reconstructs endoderm differentiation and localizes a candidate critical-transition window">
+            <img id="figure-image" src="assets/figures/figure1.webp" loading="lazy" alt="Figure 1: Overview of the MICTer framework">
           </button>
           <details class="figure-legend">
             <summary>Figure legend</summary>
@@ -212,6 +221,7 @@
         <article class="letter-paper" id="letter-copy" aria-label="Cover letter draft">
           <h3>MICTer localizes candidate critical transition windows through manifold-informed landscape dynamics</h3>
           <div id="letter-body"></div>
+          <p class="letter-figure-reference"><a href="assets/pdfs/figure1.pdf" target="_blank" rel="noopener">Figure 1 · Overview of the MICTer framework (PDF)</a></p>
         </article>
       </div>
     </section>
@@ -235,6 +245,6 @@
       <img id="dialog-image" alt="Expanded manuscript figure">
     </div>
   </dialog>
-  <noscript><p class="noscript">Enable JavaScript for the interactive panels and figure tabs. <a href="assets/pdfs/figure2.pdf">Open the main figure PDF</a> or <a href="downloads/scMICTer_cover_letter.txt">read the cover letter</a>.</p></noscript>
+  <noscript><p class="noscript">Enable JavaScript for the interactive panels and figure tabs. <a href="assets/pdfs/figure1.pdf">Open Figure 1 (PDF)</a> or <a href="downloads/scMICTer_cover_letter.txt">read the cover letter</a>.</p></noscript>
 </body>
 </html>

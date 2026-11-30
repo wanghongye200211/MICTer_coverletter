@@ -1,5 +1,14 @@
 window.FIGURES = [
   {
+    "id": "figure1",
+    "label": "Figure 1",
+    "short": "Framework overview",
+    "title": "Overview of the MICTer framework",
+    "image": "assets/figures/figure1.webp",
+    "pdf": "assets/pdfs/figure1.pdf",
+    "legend": "Figure 1  Overview of the MICTer framework\n\na, A manifold-informed autoencoder maps expression snapshots to a low-dimensional transition manifold using diffusion geodesic distances. b, Potential-driven transport models population dynamics in latent space. c, Potential change at fixed states and mass-weighted dynamical activity are combined across stochastic simulations to score candidate transition windows. d, Downstream analyses include trajectory reconstruction, candidate driver-gene identification, in silico perturbation and cell–cell communication."
+  },
+  {
     "id": "figure2",
     "label": "Figure 2",
     "short": "Endoderm",

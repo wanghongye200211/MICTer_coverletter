@@ -179,6 +179,7 @@ a { color: var(--accent); text-underline-offset: .2em; }
 }
 
 .hero-result button,
+.workflow-figure button,
 .card-image,
 .figure-image-button {
   position: relative;
@@ -218,9 +219,14 @@ a { color: var(--accent); text-underline-offset: .2em; }
   font-weight: 700;
 }
 
-.hero-result button:hover .figure-expand { background: var(--accent); color: #fff; }
+.hero-result button:hover .figure-expand,
+.workflow-figure button:hover .figure-expand { background: var(--accent); color: #fff; }
 
 .workflow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(145px, 208px);
+  align-items: center;
+  gap: clamp(18px, 3vw, 34px);
   padding: clamp(20px, 3vw, 32px);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -261,6 +267,20 @@ a { color: var(--accent); text-underline-offset: .2em; }
   color: var(--accent);
   flex: none;
 }
+
+.workflow-figure {
+  width: min(100%, 208px);
+  justify-self: center;
+}
+
+.workflow-figure button {
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.workflow-figure img { width: 100%; height: auto; }
+.workflow-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .82rem; }
 
 .content-section { padding-block: clamp(40px, 6.4vw, 80px); }
 
@@ -346,6 +366,10 @@ a { color: var(--accent); text-underline-offset: .2em; }
   border-bottom: 1px solid var(--line);
   border-radius: var(--radius) var(--radius) 0 0;
   background: #f6f8fd;
+}
+
+@media (min-width: 691px) {
+  #figure-tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 
 .tab-list [role="tab"] {
@@ -552,6 +576,11 @@ a { color: var(--accent); text-underline-offset: .2em; }
 
 #letter-body p { margin-top: 1em; }
 
+.letter-figure-reference {
+  margin-top: 1em;
+  font-size: .9rem;
+}
+
 .site-footer {
   display: flex;
   align-items: center;
@@ -642,7 +671,8 @@ dialog::backdrop { background: #12203bb3; }
   .hero-copy p { margin-block: 14px 19px; }
   .hero-result img { max-height: 300px; }
 
-  .workflow-path { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .workflow, .workflow-path { grid-template-columns: minmax(0, 1fr); }
+  .workflow-path { gap: 7px; }
   .workflow-path li { min-height: 42px; }
   .workflow-path li:not(:last-child)::after { content: "↓" / ""; }
 
@@ -698,4 +728,5 @@ dialog::backdrop { background: #12203bb3; }
   .letter-paper { padding: 0; border: 0; }
   .letter-paper h3 { margin-bottom: 10pt; font-size: 14pt; }
   #letter-body { font-size: 10.5pt; line-height: 1.55; color: #111; }
+  .letter-figure-reference { break-inside: avoid; font-size: 9pt; }
 }

@@ -133,7 +133,7 @@
       $('#figures').scrollIntoView({behavior: 'instant'});
     }
   }
-  selectFigure('figure2');
+  selectFigure(figures[0].id);
   window.addEventListener('hashchange', readHash);
   if (location.hash.startsWith('#figure')) requestAnimationFrame(readHash);
 })();
