@@ -8,7 +8,7 @@
   <title>MICTer · Manifold-Informed Critical Transition Decipherer</title>
   <link rel="icon" href="assets/favicon.svg?v=f3c00a15ccfc" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=20261130-2">
-  <link rel="stylesheet" href="framework.css?v=20261130-2">
+  <link rel="stylesheet" href="framework.css?v=20261130-3">
   <script src="data-endoderm.js?v=20261127" defer></script>
   <script src="data.js?v=20261127" defer></script>
   <script src="data-emt-met.js?v=20261127" defer></script>
@@ -30,8 +30,8 @@
       <nav id="navigation" aria-label="Main navigation">
         <a href="#overview" class="active">Overview</a>
         <a href="#model">Model</a>
-        <a href="#evidence">Results</a>
         <a href="#interactive">Interactive</a>
+        <a href="#evidence">Results</a>
         <a href="#figures">Figures</a>
       </nav>
       <a class="button header-action" href="#letter">Cover letter <span aria-hidden="true">↗</span></a>
@@ -42,11 +42,11 @@
   <main id="main">
     <section class="overview-hero section-inner" id="overview" aria-labelledby="hero-title">
       <div class="overview-copy">
-        <p class="overview-name">MICTer</p>
-        <h1 id="hero-title">Locate when cell states change.</h1>
-        <p class="overview-summary">Continuous dynamics, candidate transition windows and molecular readouts across five time series.</p>
+        <h1 id="hero-title">MICTer</h1>
+        <p class="overview-full-name">Manifold-Informed Critical Transition Decipherer</p>
+        <p class="overview-summary">MICTer reconstructs cell population dynamics from single-cell snapshots and identifies candidate transition windows.</p>
         <div class="overview-actions">
-          <a class="overview-primary" href="#evidence">Explore results</a>
+          <a class="overview-primary" href="#interactive">Explore dynamics</a>
           <a class="overview-link" href="#figures">View full figures</a>
         </div>
       </div>
@@ -94,20 +94,63 @@
             <p>Potential change at fixed cell states and dynamical activity are combined to locate candidate transition windows.</p>
           </figcaption>
         </figure>
-        <figure class="framework-panel framework-panel-wide">
-          <button class="open-figure" type="button" data-figure="figure1" data-panel="d" aria-label="Enlarge Figure 1d, downstream analysis">
-            <img src="assets/figures/figure1d.webp" width="2200" height="658" alt="Trajectory reconstruction, candidate driver genes, in silico perturbation and cell–cell communication" loading="lazy">
-          </button>
-          <figcaption>
-            <h3>Downstream analysis</h3>
-            <p>Reconstructed trajectories support candidate-gene ranking, in silico perturbations and cell–cell communication analysis.</p>
-          </figcaption>
-        </figure>
+      </div>
+    </section>
+
+    <section class="section-band" id="interactive" aria-labelledby="interactive-title">
+      <div class="section-inner content-section">
+        <h2 id="interactive-title">Interactive dynamics</h2>
+        <div class="interactive-shell">
+          <div class="tab-list" id="dataset-tabs" role="tablist" aria-label="Interactive dataset"></div>
+          <p id="explorer-status" role="status" hidden></p>
+          <div class="explorer" id="explorer-panel" role="tabpanel">
+            <header class="explorer-header">
+              <h3 id="explorer-title">Endoderm · GSE75748 · 0–96 h</h3>
+              <div class="playback">
+                <button class="button play-button" id="play" type="button" aria-label="Play population reconstruction">▶ Play</button>
+                <label class="visually-hidden" for="time-slider">Population time</label>
+                <input id="time-slider" type="range" min="0" max="299" step="1" value="0">
+                <output id="time-output" for="time-slider" aria-live="off">0 h</output>
+              </div>
+            </header>
+            <div class="explorer-plots">
+              <div class="plot-cell">
+                <div class="plot-heading"><h4>Cell-state distribution</h4></div>
+                <canvas id="population-plot" width="640" height="420" aria-label="Observed background and reconstructed cells on the fixed PCA reference" role="img"></canvas>
+                <div class="plot-key">
+                  <span><i class="key-dot observed-key"></i><span id="observed-legend">All observed cells</span></span>
+                  <span><i class="key-dot reconstructed-key"></i>Reconstructed population</span>
+                </div>
+              </div>
+              <div class="plot-cell">
+                <div class="plot-heading"><h4 id="score-heading">Transition score</h4><span id="score-value">C(t) = 1.00</span></div>
+                <svg id="score-plot" viewBox="0 0 640 420" role="img" aria-label="Transition score through the current population time"></svg>
+                <div class="plot-key"><span><i class="key-line"></i><span id="score-legend">32-rollout mean</span></span></div>
+              </div>
+            </div>
+            <details class="explorer-details">
+              <summary>Data and sampling</summary>
+              <p id="dataset-badge">Time course · 6 sampled stages</p>
+              <p id="frame-note">384 displayed reconstruction points · sampled time</p>
+              <p id="explorer-footnote">The 300 reconstruction frames are about 0.32 hours apart. The score was evaluated every 0.6 hours.</p>
+              <p>Population snapshots and scores come from separate simulations. The browser linearly interpolates the score between cached samples. The full time course contributed to model fitting.</p>
+            </details>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section-inner content-section" id="evidence" aria-labelledby="evidence-title">
-      <h2 id="evidence-title">Downstream analysis capabilities.</h2>
+      <h2 id="evidence-title">Downstream analysis</h2>
+      <figure class="framework-panel framework-panel-wide downstream-overview">
+        <button class="open-figure" type="button" data-figure="figure1" data-panel="d" aria-label="Enlarge Figure 1d, downstream analysis">
+          <img src="assets/figures/figure1d.webp" width="2200" height="658" alt="Trajectory reconstruction, candidate driver genes, in silico perturbation and cell–cell communication" loading="lazy">
+        </button>
+        <figcaption>
+          <h3>Analysis overview</h3>
+          <p>Reconstructed trajectories support candidate-gene ranking, in silico perturbations and cell–cell communication analysis.</p>
+        </figcaption>
+      </figure>
       <div class="evidence-grid">
         <article class="evidence-card">
           <button class="open-figure card-image" data-figure="figure2" aria-label="Open Figure 2">
@@ -169,49 +212,6 @@
             <a href="#figure6" data-select-figure="figure6" aria-label="View full Figure 6, panel 6h shown">Figure 6h ↗</a>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="section-band" id="interactive" aria-labelledby="interactive-title">
-      <div class="section-inner content-section">
-        <h2 id="interactive-title">Interactive dynamics</h2>
-        <div class="interactive-shell">
-          <div class="tab-list" id="dataset-tabs" role="tablist" aria-label="Interactive dataset"></div>
-          <p id="explorer-status" role="status" hidden></p>
-          <div class="explorer" id="explorer-panel" role="tabpanel">
-            <header class="explorer-header">
-              <h3 id="explorer-title">Endoderm · GSE75748 · 0–96 h</h3>
-              <div class="playback">
-                <button class="button play-button" id="play" type="button" aria-label="Play population reconstruction">▶ Play</button>
-                <label class="visually-hidden" for="time-slider">Population time</label>
-                <input id="time-slider" type="range" min="0" max="299" step="1" value="0">
-                <output id="time-output" for="time-slider" aria-live="off">0 h</output>
-              </div>
-            </header>
-            <div class="explorer-plots">
-              <div class="plot-cell">
-                <div class="plot-heading"><h4>Cell-state distribution</h4></div>
-                <canvas id="population-plot" width="640" height="420" aria-label="Observed background and reconstructed cells on the fixed PCA reference" role="img"></canvas>
-                <div class="plot-key">
-                  <span><i class="key-dot observed-key"></i><span id="observed-legend">All observed cells</span></span>
-                  <span><i class="key-dot reconstructed-key"></i>Reconstructed population</span>
-                </div>
-              </div>
-              <div class="plot-cell">
-                <div class="plot-heading"><h4 id="score-heading">Transition score</h4><span id="score-value">C(t) = 1.00</span></div>
-                <svg id="score-plot" viewBox="0 0 640 420" role="img" aria-label="Transition score through the current population time"></svg>
-                <div class="plot-key"><span><i class="key-line"></i><span id="score-legend">32-rollout mean</span></span></div>
-              </div>
-            </div>
-            <details class="explorer-details">
-              <summary>Data and sampling</summary>
-              <p id="dataset-badge">Time course · 6 sampled stages</p>
-              <p id="frame-note">384 displayed reconstruction points · sampled time</p>
-              <p id="explorer-footnote">The 300 reconstruction frames are about 0.32 hours apart. The score was evaluated every 0.6 hours.</p>
-              <p>Population snapshots and scores come from separate simulations. The browser linearly interpolates the score between cached samples. The full time course contributed to model fitting.</p>
-            </details>
-          </div>
-        </div>
       </div>
     </section>
 

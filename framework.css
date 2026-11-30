@@ -1,5 +1,6 @@
 .overview-hero,
-.framework {
+.framework,
+.downstream-overview {
   --figure-ink: #192c3f;
   --figure-muted: #536273;
   --figure-rule: #d7dfe7;
@@ -9,38 +10,37 @@
 
 .overview-hero {
   display: grid;
-  grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(32px, 5.2vw, 78px);
-  padding-block: clamp(36px, 5vw, 74px) clamp(44px, 5.5vw, 80px);
-}
-
-.overview-name {
-  margin: 0 0 15px;
-  color: var(--figure-accent);
-  font-size: clamp(1.2rem, 2vw, 1.56rem);
-  font-weight: 740;
-  letter-spacing: -.035em;
+  gap: clamp(32px, 5vw, 70px);
+  padding-block: clamp(28px, 4.2vw, 56px) clamp(38px, 5vw, 64px);
 }
 
 .overview-copy h1 {
-  max-width: 11ch;
   margin: 0;
   color: var(--figure-ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2.6rem, 5.3vw, 5.15rem);
-  font-weight: 400;
-  line-height: 1.02;
-  letter-spacing: -.055em;
-  text-wrap: balance;
+  font-size: clamp(2.5rem, 4.3vw, 3.5rem);
+  font-weight: 780;
+  line-height: 1.05;
+  letter-spacing: -.045em;
+}
+
+.overview-full-name {
+  max-width: 28ch;
+  margin: 10px 0 0;
+  color: var(--figure-ink);
+  font-size: clamp(1.2rem, 1.85vw, 1.52rem);
+  font-weight: 580;
+  line-height: 1.28;
+  text-wrap: pretty;
 }
 
 .overview-summary {
-  max-width: 34ch;
-  margin: 20px 0 24px;
+  max-width: 42ch;
+  margin: 16px 0 23px;
   color: var(--figure-muted);
-  font-size: clamp(1rem, 1.45vw, 1.18rem);
-  line-height: 1.55;
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.58;
 }
 
 .overview-actions {
@@ -76,6 +76,7 @@
   color: var(--figure-accent);
   font-size: .92rem;
   font-weight: 680;
+  text-decoration: underline;
   text-underline-offset: .24em;
 }
 
@@ -216,13 +217,27 @@
 
 .framework-panel-wide figcaption { padding-top: 0; }
 
+.downstream-overview { margin-bottom: clamp(24px, 4vw, 40px); }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .overview-plate,
+  .framework-panel button {
+    transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+  }
+
+  .overview-plate:hover,
+  .framework-panel button:hover {
+    transform: scale(1.025);
+    box-shadow: 0 12px 26px #23394e19;
+  }
+}
+
 @media (max-width: 760px) {
   .overview-hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
     padding-block: 30px 40px;
   }
-  .overview-copy h1 { max-width: 14ch; text-wrap: wrap; }
   .overview-summary { margin-block: 16px 19px; }
   .overview-plate { justify-self: start; }
   .framework-panel-wide { grid-template-columns: minmax(0, 1fr); }
