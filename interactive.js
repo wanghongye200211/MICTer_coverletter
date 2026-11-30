@@ -165,10 +165,10 @@
     ctx.stroke();
 
     // Axis titles
-    ctx.fillStyle = '#5f7087';
-    ctx.font = '600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif';
+    ctx.fillStyle = '#47586e';
+    ctx.font = '600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText(current.axes[0], padLeft + plotW / 2, height - 14);
+    ctx.fillText(current.axes[0], padLeft + plotW / 2, height - 13);
     ctx.save();
     ctx.translate(18, padTop + plotH / 2);
     ctx.rotate(-Math.PI / 2);
@@ -257,9 +257,9 @@
         'stroke-width': value === 0 ? 1.1 : 1
       }));
       svg.append(svgElement('text', {
-        x: padLeft - 10, y: yPos + 4,
-        fill: '#6e7e94', 'text-anchor': 'end',
-        'font-size': 11, 'font-family': 'ui-monospace, "SF Mono", Menlo, monospace'
+        x: padLeft - 10, y: yPos + 5,
+        fill: '#56677d', 'text-anchor': 'end',
+        'font-size': 13.5, 'font-family': 'ui-monospace, "SF Mono", Menlo, monospace'
       }, Number(value.toFixed(2))));
     }
 
@@ -278,24 +278,24 @@
         stroke: '#c6d1e0', 'stroke-width': 1
       }));
       svg.append(svgElement('text', {
-        x: xPos, y: plotBottom + 20,
-        fill: '#6e7e94', 'text-anchor': 'middle',
-        'font-size': 11, 'font-family': 'ui-monospace, "SF Mono", Menlo, monospace'
+        x: xPos, y: plotBottom + 22,
+        fill: '#56677d', 'text-anchor': 'middle',
+        'font-size': 13.5, 'font-family': 'ui-monospace, "SF Mono", Menlo, monospace'
       }, tick));
     }
 
     // Axis titles
     svg.append(svgElement('text', {
-      x: padLeft + plotW / 2, y: height - 14,
-      fill: '#5f7087', 'text-anchor': 'middle',
-      'font-size': 12, 'font-weight': 600,
+      x: padLeft + plotW / 2, y: height - 12,
+      fill: '#47586e', 'text-anchor': 'middle',
+      'font-size': 15, 'font-weight': 600,
       'font-family': '-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif'
     }, `Time (${timeUnit})`));
 
     svg.append(svgElement('text', {
       transform: `translate(16,${padTop + plotH / 2}) rotate(-90)`,
-      fill: '#5f7087', 'text-anchor': 'middle',
-      'font-size': 12, 'font-weight': 600,
+      fill: '#47586e', 'text-anchor': 'middle',
+      'font-size': 15, 'font-weight': 600,
       'font-family': '-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif'
     }, score.heading));
 

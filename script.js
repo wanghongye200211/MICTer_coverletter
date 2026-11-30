@@ -183,10 +183,10 @@
           document.execCommand('copy');
           area.remove();
         }
-        copyLetterButton.textContent = 'Copied to clipboard ✓';
+        copyLetterButton.textContent = 'Copied ✓';
         window.clearTimeout(copyTimeout);
         copyTimeout = window.setTimeout(() => {
-          copyLetterButton.textContent = 'Copy letter text';
+          copyLetterButton.textContent = 'Copy text';
         }, 2200);
       } catch {
         copyLetterButton.textContent = 'Copy unavailable — use Download';
@@ -255,7 +255,7 @@
     button.setAttribute('aria-controls', 'figure-panel');
 
     const label = document.createElement('span');
-    label.textContent = `Fig. 0${index + 1}`;
+    label.textContent = figure.label;
     const title = document.createElement('strong');
     title.textContent = figure.short;
 
@@ -291,7 +291,7 @@
     dialogImage.alt = `${selectedFigure.label}: ${selectedFigure.title}`;
     dialogPdf.href = selectedFigure.pdf;
     dialogNavGroup.hidden = false;
-    dialogHint.textContent = 'Click image to toggle zoom · ← / → to browse figures · Escape to close';
+    if (dialogHint) dialogHint.textContent = 'Click image to toggle zoom · ← / → to browse figures · Escape to close';
     setDialogZoom(false);
   }
 
@@ -307,7 +307,7 @@
       dialogImage.alt = panelImage?.alt || `${label}: ${title}`;
       dialogPdf.href = selectedFigure.pdf;
       dialogNavGroup.hidden = true;
-      dialogHint.textContent = 'Click image to toggle zoom · Escape to close';
+      if (dialogHint) dialogHint.textContent = 'Click image to toggle zoom · Escape to close';
       setDialogZoom(false);
     } else {
       dialogMode = 'figure';

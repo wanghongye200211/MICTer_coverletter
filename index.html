@@ -6,18 +6,18 @@
   <meta name="description" content="MICTer links reconstructed cell dynamics to candidate transition windows across five differentiation and transition time series.">
   <meta name="theme-color" content="#155f7c">
   <title>MICTer · Manifold-Informed Critical Transition Decipherer</title>
-  <link rel="icon" href="assets/favicon.svg?v=20261130-9" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261130-9">
-  <link rel="stylesheet" href="framework.css?v=20261130-9">
-  <script src="data-endoderm.js?v=20261130-9" defer></script>
-  <script src="data.js?v=20261130-9" defer></script>
-  <script src="data-emt-met.js?v=20261130-9" defer></script>
-  <script src="data-pancreatic.js?v=20261130-9" defer></script>
-  <script src="data-cardiac.js?v=20261130-9" defer></script>
-  <script src="dataset-config.js?v=20261130-9" defer></script>
-  <script src="interactive.js?v=20261130-9" defer></script>
-  <script src="figure-config.js?v=20261130-9" defer></script>
-  <script src="script.js?v=20261130-9" defer></script>
+  <link rel="icon" href="assets/favicon.svg?v=20261130-10" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261130-10">
+  <link rel="stylesheet" href="framework.css?v=20261130-10">
+  <script src="data-endoderm.js?v=20261130-10" defer></script>
+  <script src="data.js?v=20261130-10" defer></script>
+  <script src="data-emt-met.js?v=20261130-10" defer></script>
+  <script src="data-pancreatic.js?v=20261130-10" defer></script>
+  <script src="data-cardiac.js?v=20261130-10" defer></script>
+  <script src="dataset-config.js?v=20261130-10" defer></script>
+  <script src="interactive.js?v=20261130-10" defer></script>
+  <script src="figure-config.js?v=20261130-10" defer></script>
+  <script src="script.js?v=20261130-10" defer></script>
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -26,7 +26,7 @@
   <div class="site-header-wrap">
     <header class="site-header" id="site-header">
       <a class="brand" href="#overview" aria-label="MICTer home">
-        <img class="brand-logo" src="assets/favicon.svg?v=20261130-9" width="44" height="44" alt="">
+        <img class="brand-logo" src="assets/favicon.svg?v=20261130-10" width="46" height="46" alt="">
         <strong>MICTer</strong>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
@@ -46,23 +46,20 @@
       <section class="overview-hero section-inner" id="overview" aria-labelledby="hero-title">
         <div class="overview-copy">
           <div class="hero-brand">
-            <img class="hero-logo" src="assets/favicon.svg?v=20261130-9" width="78" height="78" alt="">
+            <img class="hero-logo" src="assets/favicon.svg?v=20261130-10" width="80" height="80" alt="">
             <h1 id="hero-title">MICTer</h1>
           </div>
           <div class="hero-accent-rule" aria-hidden="true"></div>
           <p class="overview-full-name">Manifold-Informed Critical Transition Decipherer</p>
-          <div class="overview-lead">
-            <p>MICTer reconstructs continuous cell population dynamics from sparse single-cell snapshots and localizes candidate critical transition windows where the underlying potential landscape reorganizes.</p>
-            <p>By combining manifold-aware latent encoding with HJB-regularized potential transport, it links reconstructed trajectories to driver-gene ranking, <em>in silico</em> perturbations, and cell–cell communication.</p>
-          </div>
+          <p class="overview-summary">MICTer reconstructs continuous cell population dynamics from sparse single-cell snapshots and localizes candidate critical transition windows where the underlying potential landscape reorganizes.</p>
           <ul class="hero-highlights">
-            <li><strong>Manifold &amp; transport</strong> — Diffusion-geodesic embedding with time-varying potential drift and growth.</li>
-            <li><strong>Transition scoring</strong> — Fixed-state potential shift and dynamical activity across stochastic rollouts.</li>
+            <li><strong>Manifold &amp; transport</strong> — Diffusion-geodesic encoding with HJB-regularized potential dynamics.</li>
+            <li><strong>Transition scoring</strong> — Fixed-state potential change combined with dynamical activity.</li>
             <li><strong>Five time series</strong> — Endoderm, targeted iPSC, EMT/MET, pancreatic endocrine, and cardiac differentiation.</li>
           </ul>
           <div class="overview-actions">
             <a class="button" href="#interactive">Explore dynamics <span class="btn-arrow" aria-hidden="true">→</span></a>
-            <a class="button secondary" href="#figures">View full figures <span class="btn-arrow" aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#figures">View figures <span class="btn-arrow" aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-authors"><strong>Hongye Wang et al.</strong><br>South China University of Technology · Foshan University</p>
         </div>
@@ -84,13 +81,13 @@
     <section class="framework section-inner" id="model" aria-labelledby="model-title">
       <header class="framework-header" data-reveal>
         <h2 id="model-title">From cell states to transition windows</h2>
-        <button class="button secondary open-figure" type="button" data-figure="figure1">Open full Figure 1 <span class="btn-arrow" aria-hidden="true">↗</span></button>
+        <button class="button secondary open-figure" type="button" data-figure="figure1">Open Figure 1 <span class="btn-arrow" aria-hidden="true">↗</span></button>
       </header>
       <div class="framework-panels">
         <figure class="framework-panel" data-reveal>
           <button class="open-figure" type="button" data-figure="figure1" data-panel="a" aria-label="Enlarge Figure 1a, manifold representation">
             <img src="assets/figures/figure1a.webp" width="1832" height="1308" alt="Manifold potential landscape and the manifold-informed autoencoder" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">Inspect panel ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <figcaption>
             <h3>Manifold representation</h3>
@@ -100,7 +97,7 @@
         <figure class="framework-panel" data-reveal>
           <button class="open-figure" type="button" data-figure="figure1" data-panel="b" aria-label="Enlarge Figure 1b, potential-driven transport">
             <img src="assets/figures/figure1b.webp" width="1716" height="1308" alt="Potential-driven transport equations and the four training-loss diagrams" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">Inspect panel ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <figcaption>
             <h3>Potential-driven transport</h3>
@@ -110,7 +107,7 @@
         <figure class="framework-panel framework-panel-wide" data-reveal>
           <button class="open-figure" type="button" data-figure="figure1" data-panel="c" aria-label="Enlarge Figure 1c, critical-transition scoring">
             <img src="assets/figures/figure1c.webp" width="2200" height="887" alt="Fixed-state potential change and dynamical activity combine into the transition score" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">Inspect panel ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <figcaption>
             <h3>Critical-transition scoring</h3>
@@ -141,10 +138,7 @@
               <div class="plot-cell">
                 <div class="plot-heading">
                   <h4>Cell-state distribution</h4>
-                  <div class="plot-heading-meta">
-                    <span class="stage-pill" id="stage-badge">Sampled</span>
-                    <span class="plot-pill" id="frame-day">0 h</span>
-                  </div>
+                  <span class="plot-pill" id="frame-day">0 h</span>
                 </div>
                 <div class="plot-canvas-wrap">
                   <canvas id="population-plot" width="640" height="410" aria-label="Observed background and reconstructed cells on the fixed reference" role="img"></canvas>
@@ -160,9 +154,7 @@
               <div class="plot-cell">
                 <div class="plot-heading">
                   <h4 id="score-heading">Transition score</h4>
-                  <div class="plot-heading-meta">
-                    <span class="plot-pill" id="score-value">C(t) = 1.00</span>
-                  </div>
+                  <span class="plot-pill" id="score-value">C(t) = 1.00</span>
                 </div>
                 <div class="plot-canvas-wrap">
                   <svg id="score-plot" viewBox="0 0 640 410" role="img" aria-label="Transition score through the current population time"></svg>
@@ -183,11 +175,11 @@
             </div>
 
             <details class="explorer-details">
-              <summary>Data and sampling</summary>
+              <summary>Sampling notes</summary>
               <div class="explorer-details-body">
                 <p id="frame-note">384 displayed reconstruction points · sampled time</p>
                 <p id="explorer-footnote">The 300 reconstruction frames are about 0.32 hours apart. The score was evaluated every 0.6 hours.</p>
-                <p>Population snapshots and scores come from separate simulations. The browser linearly interpolates the score between cached samples. Click or drag along the curve to jump to any time point. The full time course contributed to model fitting.</p>
+                <p>Population snapshots and scores come from separate simulations. The full time course contributed to model fitting.</p>
               </div>
             </details>
           </div>
@@ -203,7 +195,7 @@
       <figure class="framework-panel framework-panel-wide downstream-overview" data-reveal>
         <button class="open-figure" type="button" data-figure="figure1" data-panel="d" aria-label="Enlarge Figure 1d, downstream analysis">
           <img src="assets/figures/figure1d.webp" width="2200" height="658" alt="Trajectory reconstruction, candidate driver genes, in silico perturbation and cell–cell communication" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">Inspect panel ↗</span>
+          <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
         </button>
         <figcaption>
           <h3>Analysis overview</h3>
@@ -213,80 +205,74 @@
 
       <div class="evidence-grid">
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 2f</span><span class="card-dataset">Endoderm</span></div>
           <button class="open-figure" type="button" data-figure="figure2" aria-label="Open Figure 2">
             <img loading="lazy" src="assets/figures/result2.webp" alt="Endoderm transition window, panel 2f">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Endoderm transition window</h3>
             <p>A candidate window at 24.6–28.2 h accompanies definitive endoderm commitment.</p>
-            <a href="#figure2" data-select-figure="figure2">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure2" data-select-figure="figure2">Figure 2f · Endoderm <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 3b</span><span class="card-dataset">Targeted iPSC</span></div>
           <button class="open-figure" type="button" data-figure="figure3" aria-label="Open Figure 3">
             <img loading="lazy" src="assets/figures/selected-ipsc-velocity.webp" alt="Reconstructed velocity fields, panel 3b">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Reconstructed velocity fields</h3>
             <p>Projected drift follows progression towards mesodermal and endodermal branches.</p>
-            <a href="#figure3" data-select-figure="figure3">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure3" data-select-figure="figure3">Figure 3b · Targeted iPSC <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 4i</span><span class="card-dataset">EMT and MET</span></div>
           <button class="open-figure" type="button" data-figure="figure4" aria-label="Open Figure 4">
             <img loading="lazy" src="assets/figures/result4.webp" alt="Predicted fate responses, panel 4i">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Predicted fate responses</h3>
             <p>EMT- and MET-promoting modules shift predicted fate proportions in opposite directions.</p>
-            <a href="#figure4" data-select-figure="figure4">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure4" data-select-figure="figure4">Figure 4i · EMT and MET <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 5f</span><span class="card-dataset">Pancreatic endocrine</span></div>
           <button class="open-figure" type="button" data-figure="figure5" aria-label="Open Figure 5">
             <img loading="lazy" src="assets/figures/result5.webp" alt="Endocrine composition, panel 5f">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Endocrine composition</h3>
             <p>Predicted cell-type proportions track the observed endocrine progression.</p>
-            <a href="#figure5" data-select-figure="figure5">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure5" data-select-figure="figure5">Figure 5f · Pancreatic endocrine <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 6h</span><span class="card-dataset">Cardiac differentiation</span></div>
           <button class="open-figure" type="button" data-figure="figure6" aria-label="Open Figure 6">
             <img loading="lazy" src="assets/figures/selected-cardiac-expression.webp" alt="Cardiac gene programmes, panel 6h">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Cardiac gene programmes</h3>
             <p>Expression profiles distinguish pluripotent, intermediate, fibroblast and cardiomyocyte states.</p>
-            <a href="#figure6" data-select-figure="figure6">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure6" data-select-figure="figure6">Figure 6h · Cardiac differentiation <span aria-hidden="true">→</span></a>
           </div>
         </article>
 
         <article class="evidence-card selected-result" data-reveal>
-          <div class="card-kicker"><span class="card-panel-tag">Fig. 5k</span><span class="card-dataset">Pancreatic endocrine</span></div>
           <button class="open-figure" type="button" data-figure="figure5" aria-label="Open Figure 5">
             <img loading="lazy" src="assets/figures/selected-endocrine-communication.webp" alt="Cell–cell communication, panel 5k">
-            <span class="zoom-chip" aria-hidden="true">Inspect ↗</span>
+            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <div class="card-copy">
             <h3>Cell–cell communication</h3>
             <p>Inferred communication connects endocrine populations at day 4.</p>
-            <a href="#figure5" data-select-figure="figure5">View full figure <span aria-hidden="true">→</span></a>
+            <a href="#figure5" data-select-figure="figure5">Figure 5k · Pancreatic endocrine <span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
@@ -295,11 +281,11 @@
     <section class="section-band figures-band" id="figures" aria-labelledby="figures-title">
       <div class="section-inner">
         <div class="section-heading" data-reveal>
-          <h2 id="figures-title">Manuscript figures</h2>
+          <h2 id="figures-title">Figures</h2>
         </div>
 
         <div class="figure-browser" data-reveal>
-          <div id="figure-tabs" class="figure-tabs" role="tablist" aria-label="Manuscript figure selection"></div>
+          <div id="figure-tabs" class="figure-tabs" role="tablist" aria-label="Figure selection"></div>
           <article id="figure-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-figure1">
             <header class="figure-header">
               <h3 id="figure-title">Figure 1 · Overview of the MICTer framework</h3>
@@ -311,11 +297,11 @@
             <div class="figure-stage">
               <button class="figure-image-button" id="figure-image-button" type="button" aria-label="Enlarge selected figure">
                 <img id="figure-image" src="assets/figures/figure1.webp" loading="lazy" alt="Figure 1: Overview of the MICTer framework">
-                <span class="zoom-chip" aria-hidden="true">Click to enlarge ↗</span>
+                <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
               </button>
             </div>
             <details class="figure-legend" open>
-              <summary>Manuscript legend</summary>
+              <summary>Figure legend</summary>
               <div id="figure-legend"></div>
             </details>
           </article>
@@ -332,7 +318,7 @@
             <button class="button secondary" id="print-letter" type="button">Print / Save as PDF <span class="btn-arrow" aria-hidden="true">↗</span></button>
           </div>
           <div class="letter-sub-actions">
-            <button class="text-button" id="copy-letter" type="button">Copy letter text</button>
+            <button class="text-button" id="copy-letter" type="button">Copy text</button>
           </div>
         </div>
 
@@ -348,7 +334,7 @@
   <footer class="site-footer">
     <div class="section-inner footer-inner">
       <a class="footer-brand" href="#overview" aria-label="MICTer home">
-        <img class="footer-logo" src="assets/favicon.svg?v=20261130-9" width="36" height="36" alt="">
+        <img class="footer-logo" src="assets/favicon.svg?v=20261130-10" width="38" height="38" alt="">
         <span>MICTer</span>
       </a>
       <p class="footer-affiliations"><strong>Hongye Wang and colleagues</strong><br>South China University of Technology · Foshan University</p>
@@ -361,9 +347,9 @@
     </div>
   </footer>
 
-  <dialog id="image-dialog" aria-label="Expanded manuscript figure">
+  <dialog id="image-dialog" aria-label="Expanded figure">
     <div class="dialog-toolbar">
-      <span id="dialog-title">Manuscript figure</span>
+      <span id="dialog-title">Figure</span>
       <div class="dialog-controls">
         <div class="dialog-nav-group" id="dialog-nav-group">
           <button id="dialog-prev" class="button secondary" type="button" aria-label="Previous figure">← Prev</button>
@@ -375,9 +361,8 @@
       </div>
     </div>
     <div class="dialog-image-wrap" id="dialog-image-wrap">
-      <img id="dialog-image" alt="Expanded manuscript figure">
+      <img id="dialog-image" alt="Expanded figure">
     </div>
-    <p class="dialog-hint" id="dialog-hint">Click image to toggle zoom · ← / → to browse figures · Escape to close</p>
   </dialog>
 
   <noscript><p class="noscript">Enable JavaScript for the interactive panels and figure tabs. <a href="assets/pdfs/figure1.pdf">Open Figure 1 (PDF)</a> or <a href="downloads/scMICTer_cover_letter.txt">read the cover letter</a>.</p></noscript>
