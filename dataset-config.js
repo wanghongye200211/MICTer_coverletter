@@ -40,7 +40,7 @@ window.INTERACTIVE_DATASETS = [
     timeTicks: [0, 5, 10, 15, 20, 25, 30],
     frameDelays: [100, 140],
     score: {heading: 'Transition indicator', symbol: 'I(t)', maximum: 1.4, tick: 0.5, legend: '32-rollout mean · day 7 = 1'},
-    details: 'The 100 frames display 96 interpolated reconstructed trajectories using 384 plot positions on the observed-cell PCA reference. The indicator starts at day 7, uses a trailing 2.5-day window, and divides each rollout by its own day-7 value before averaging. This updated curve peaks at day 22.3. The linked static Figure 4 is an earlier export with a day 21.6 peak.',
+    details: 'The 100 frames display 96 interpolated reconstructed trajectories using 384 plot positions on the observed-cell PCA reference. The indicator starts at day 7, uses a trailing 2.5-day window, and divides each rollout by its own day-7 value before averaging. The indicator peaks at day 22.3, as shown in Figure 4f.',
     data: window.SCIENCE_DATA_EMT_MET
   },
   {

@@ -25,7 +25,7 @@ The playback uses cached particle coordinates. The score chart reveals the avail
 - [`index.html`](index.html) and [`styles.css`](styles.css) define the page and layout.
 - [`dataset-config.js`](dataset-config.js) defines the dataset order, labels, axes, and playback settings. [`interactive.js`](interactive.js) renders the population and score panels.
 - [`script.js`](script.js) and [`figure-config.js`](figure-config.js) support site navigation, the cover letter, and the figure browser.
-- [`assets/`](assets/) holds the static figure previews and PDFs. Figure 1 uses the 30 November 2026 submission export. The [figure index](docs/figure_index.md) and [asset manifest](docs/asset-manifest.json) record each source.
+- [`assets/`](assets/) holds the static figure previews and PDFs. Figure 1 uses the 30 November 2026 submission export. Figures 2–6 use the 1 December 2026 submission PDFs. The [figure index](docs/figure_index.md) and [asset manifest](docs/asset-manifest.json) record each source.
 - [`downloads/scMICTer_cover_letter.txt`](downloads/scMICTer_cover_letter.txt) is the plain-text cover letter. The page also offers a print view.
 
-The page loads its data and styles locally. To regenerate the static main-figure previews and PDFs, run `python3 tools/build_assets.py` from the repository root with Pillow, the Figure 1 submission exports, and the 13 November Illustrator export bundle available.
+The page loads its data and styles locally. To regenerate the main-figure previews, Figure 1 panel crops and PDFs, run `python3 tools/build_assets.py` from the repository root with Pillow, Poppler and the submission exports available.
