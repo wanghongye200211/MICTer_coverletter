@@ -312,15 +312,16 @@
   line-height: 1.54;
 }
 
-/* Wide Feature Plate (Panel c & Panel d) */
+/* The three panels in Figure 1 each span the width of the source slide. */
 .framework-panel-wide {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: minmax(0, 2.8fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 3fr) minmax(270px, 1fr);
   align-items: stretch;
 }
 
 .framework-panel-wide button {
+  min-width: 0;
   border-bottom: 0;
   border-right: 1px solid var(--line);
   display: flex;

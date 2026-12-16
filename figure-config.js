@@ -4,9 +4,9 @@ window.FIGURES = [
     "label": "Figure 1",
     "short": "Framework overview",
     "title": "Overview of the MICTer framework",
-    "image": "assets/figures/figure1.webp",
-    "pdf": "assets/pdfs/figure1.pdf",
-    "legend": "Figure 1  Overview of the MICTer framework\n\na, A manifold-informed autoencoder maps expression snapshots to a low-dimensional transition manifold using diffusion geodesic distances. b, Potential-driven transport models population dynamics in latent space. c, Potential change at fixed states and mass-weighted dynamical activity are combined across stochastic simulations to score candidate transition windows. d, Downstream analyses include trajectory reconstruction, candidate driver-gene identification, in silico perturbation and cell–cell communication."
+    "image": "assets/figures/figure1.webp?v=20261216",
+    "pdf": "assets/pdfs/figure1.pdf?v=20261216",
+    "legend": "Figure 1  Overview of the MICTer framework\n\na, A manifold-informed autoencoder learns a low-dimensional representation of cell states by reconstructing gene expression and preserving diffusion geodesic distances. b, The negative potential gradient drives cell-state transitions, and a growth field changes population mass. Training combines matching, manifold geometry, dynamic and physics losses. The transition score C(t) combines the magnitude of potential change at fixed states, Q(t), with dynamical action, A(t). c, Applications include trajectory reconstruction, localization of candidate transition windows, in silico perturbation and functional analysis."
   },
   {
     "id": "figure2",

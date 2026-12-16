@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-13",
+  "date": "2026-12-16",
   "result_pdf_render_edge": 4200,
   "manuscript": "../Manuscript_MICTer.docx",
   "supplement": "../Supplemental_Material_MICTer.docx",
@@ -23,18 +23,62 @@
   "assets": [
     {
       "figure": "Figure 1",
-      "export_date": "2026-11-30",
-      "source": "../投稿/figures/figure1_11.30.png",
-      "source_sha256": "d62b7bd7c3a1d3c34feb33b2b9c874178ee791ff358ed5b323a00ea5c42ad18b",
-      "pdf_source": "../投稿/figures/figure1_11.30.pdf",
-      "pdf_source_sha256": "8fda540849577dcd26f8b288bc04108ce1a0736cfae1cb8c81dd6184cb700066",
+      "export_date": "2026-12-16",
+      "source": "../投稿/figures/figure1_1216.pptx",
+      "source_sha256": "f3d3150289c8c58a836ae42312ec976d97f58a38303e8d168fc9b953ccbd5778",
+      "pdf_source": "assets/pdfs/figure1.pdf",
+      "pdf_source_sha256": "2aad3915617e2896c1952e96b36ecbd29a5a28b8785accd714ce7722d378cd9b",
       "preview": "assets/figures/figure1.webp",
       "pdf": "assets/pdfs/figure1.pdf",
       "panels": [
-        {"preview": "assets/figures/figure1a.webp", "crop": [20, 14, 1852, 1322]},
-        {"preview": "assets/figures/figure1b.webp", "crop": [1857, 14, 3573, 1322]},
-        {"preview": "assets/figures/figure1c.webp", "crop": [20, 1327, 3573, 2760]},
-        {"preview": "assets/figures/figure1d.webp", "crop": [20, 2758, 3573, 3821]}
+        {
+          "preview": "assets/figures/figure1a.webp",
+          "crop": [
+            0,
+            0,
+            4453,
+            1632
+          ],
+          "preview_size": [
+            3000,
+            1099
+          ]
+        },
+        {
+          "preview": "assets/figures/figure1b.webp",
+          "crop": [
+            0,
+            1632,
+            4453,
+            3490
+          ],
+          "preview_size": [
+            3000,
+            1252
+          ]
+        },
+        {
+          "preview": "assets/figures/figure1c.webp",
+          "crop": [
+            0,
+            3490,
+            4453,
+            4800
+          ],
+          "preview_size": [
+            3000,
+            883
+          ]
+        }
+      ],
+      "render_edge": 4800,
+      "render_size": [
+        4453,
+        4800
+      ],
+      "preview_size": [
+        3340,
+        3600
       ]
     },
     {

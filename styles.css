@@ -1577,6 +1577,23 @@ dialog::backdrop {
   }
 }
 
+@media (max-width: 410px) {
+  .site-header {
+    gap: 6px;
+    padding-inline: 8px;
+  }
+
+  .brand-logo,
+  .header-action .btn-arrow {
+    display: none;
+  }
+
+  .header-action,
+  .menu-toggle {
+    padding-inline: 8px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

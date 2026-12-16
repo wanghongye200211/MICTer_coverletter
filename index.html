@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#155f7c">
   <title>MICTer · Manifold-Informed Critical Transition Decipherer</title>
   <link rel="icon" href="assets/favicon.svg?v=20261130-10" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261130-10">
-  <link rel="stylesheet" href="framework.css?v=20261130-10">
+  <link rel="stylesheet" href="styles.css?v=20261216">
+  <link rel="stylesheet" href="framework.css?v=20261216">
   <script src="data-endoderm.js?v=20261130-10" defer></script>
   <script src="data.js?v=20261201-2" defer></script>
   <script src="data-emt-met.js?v=20261130-10" defer></script>
@@ -16,7 +16,7 @@
   <script src="data-cardiac.js?v=20261130-10" defer></script>
   <script src="dataset-config.js?v=20261201" defer></script>
   <script src="interactive.js?v=20261130-10" defer></script>
-  <script src="figure-config.js?v=20261201-2" defer></script>
+  <script src="figure-config.js?v=20261216" defer></script>
   <script src="script.js?v=20261130-10" defer></script>
 </head>
 <body>
@@ -67,7 +67,7 @@
         <figure class="overview-plate">
           <button class="open-figure" type="button" data-figure="figure1" aria-label="Enlarge Figure 1, overview of the MICTer framework">
             <span class="overview-plate-media">
-              <img src="assets/figures/figure1.webp" width="2597" height="2800" alt="Overview of the MICTer framework, from manifold representation to transition scoring and downstream analysis" fetchpriority="high">
+              <img src="assets/figures/figure1.webp?v=20261216" width="3340" height="3600" alt="Overview of the MICTer framework, from manifold representation to transition scoring and downstream analysis" fetchpriority="high">
             </span>
             <span class="overview-figure-caption" aria-hidden="true">
               <span><strong>Figure 1</strong> · Overview of the MICTer framework</span>
@@ -84,34 +84,24 @@
         <button class="button secondary open-figure" type="button" data-figure="figure1">Open Figure 1 <span class="btn-arrow" aria-hidden="true">↗</span></button>
       </header>
       <div class="framework-panels">
-        <figure class="framework-panel" data-reveal>
+        <figure class="framework-panel framework-panel-wide" data-reveal>
           <button class="open-figure" type="button" data-figure="figure1" data-panel="a" aria-label="Enlarge Figure 1a, manifold representation">
-            <img src="assets/figures/figure1a.webp" width="1832" height="1308" alt="Manifold potential landscape and the manifold-informed autoencoder" loading="lazy">
+            <img src="assets/figures/figure1a.webp?v=20261216" width="3000" height="1099" alt="Cell states on a potential landscape and a manifold-informed autoencoder trained with diffusion geodesic distances" loading="lazy">
             <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <figcaption>
             <h3>Manifold representation</h3>
-            <p>A manifold-informed autoencoder embeds expression snapshots on a low-dimensional transition manifold.</p>
-          </figcaption>
-        </figure>
-        <figure class="framework-panel" data-reveal>
-          <button class="open-figure" type="button" data-figure="figure1" data-panel="b" aria-label="Enlarge Figure 1b, potential-driven transport">
-            <img src="assets/figures/figure1b.webp" width="1716" height="1308" alt="Potential-driven transport equations and the four training-loss diagrams" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
-          </button>
-          <figcaption>
-            <h3>Potential-driven transport</h3>
-            <p>A time-varying potential guides population transport in latent space alongside growth.</p>
+            <p>The autoencoder maps gene expression to a low-dimensional manifold while preserving diffusion geodesic distances between cells.</p>
           </figcaption>
         </figure>
         <figure class="framework-panel framework-panel-wide" data-reveal>
-          <button class="open-figure" type="button" data-figure="figure1" data-panel="c" aria-label="Enlarge Figure 1c, critical-transition scoring">
-            <img src="assets/figures/figure1c.webp" width="2200" height="887" alt="Fixed-state potential change and dynamical activity combine into the transition score" loading="lazy">
+          <button class="open-figure" type="button" data-figure="figure1" data-panel="b" aria-label="Enlarge Figure 1b, potential-driven transport and transition scoring">
+            <img src="assets/figures/figure1b.webp?v=20261216" width="3000" height="1252" alt="Four training losses and the transition score C(t), which combines potential change Q(t) and dynamical action A(t)" loading="lazy">
             <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
           </button>
           <figcaption>
-            <h3>Critical-transition scoring</h3>
-            <p>Potential change at fixed cell states and dynamical activity are combined to locate candidate transition windows.</p>
+            <h3>Transport and transition scoring</h3>
+            <p>The negative potential gradient drives cell movement, and growth changes population mass. The score C(t) combines potential change Q(t) at fixed states with dynamical action A(t).</p>
           </figcaption>
         </figure>
       </div>
@@ -193,13 +183,13 @@
       </div>
 
       <figure class="framework-panel framework-panel-wide downstream-overview" data-reveal>
-        <button class="open-figure" type="button" data-figure="figure1" data-panel="d" aria-label="Enlarge Figure 1d, downstream analysis">
-          <img src="assets/figures/figure1d.webp" width="2200" height="658" alt="Trajectory reconstruction, candidate driver genes, in silico perturbation and cell–cell communication" loading="lazy">
+        <button class="open-figure" type="button" data-figure="figure1" data-panel="c" aria-label="Enlarge Figure 1c, applications of MICTer">
+          <img src="assets/figures/figure1c.webp?v=20261216" width="3000" height="883" alt="Trajectory reconstruction, transition window localization, in silico perturbation and functional analysis" loading="lazy">
           <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
         </button>
         <figcaption>
-          <h3>Analysis overview</h3>
-          <p>Reconstructed trajectories support candidate-gene ranking, in silico perturbations and cell–cell communication analysis.</p>
+          <h3>Applications of MICTer</h3>
+          <p>MICTer reconstructs trajectories and identifies candidate transition windows. Simulated perturbations and functional analysis help interpret the associated changes in cell fate.</p>
         </figcaption>
       </figure>
 
@@ -291,12 +281,12 @@
               <h3 id="figure-title">Figure 1 · Overview of the MICTer framework</h3>
               <div class="figure-actions">
                 <button id="enlarge-figure" class="button secondary" type="button">Enlarge <span class="btn-arrow" aria-hidden="true">↗</span></button>
-                <a id="figure-pdf" class="button" href="assets/pdfs/figure1.pdf" target="_blank" rel="noopener">Open PDF <span class="btn-arrow" aria-hidden="true">↗</span></a>
+                <a id="figure-pdf" class="button" href="assets/pdfs/figure1.pdf?v=20261216" target="_blank" rel="noopener">Open PDF <span class="btn-arrow" aria-hidden="true">↗</span></a>
               </div>
             </header>
             <div class="figure-stage">
               <button class="figure-image-button" id="figure-image-button" type="button" aria-label="Enlarge selected figure">
-                <img id="figure-image" src="assets/figures/figure1.webp" loading="lazy" alt="Figure 1: Overview of the MICTer framework">
+                <img id="figure-image" src="assets/figures/figure1.webp?v=20261216" loading="lazy" alt="Figure 1: Overview of the MICTer framework">
                 <span class="zoom-chip" aria-hidden="true">Enlarge ↗</span>
               </button>
             </div>
@@ -325,7 +315,7 @@
         <article class="letter-paper" id="letter-copy" aria-label="Cover letter draft" data-reveal>
           <h3>MICTer localizes candidate critical transition windows through manifold-informed landscape dynamics</h3>
           <div id="letter-body"></div>
-          <p class="letter-figure-reference"><a href="assets/pdfs/figure1.pdf" target="_blank" rel="noopener">Figure 1 · Overview of the MICTer framework (PDF) <span aria-hidden="true">↗</span></a></p>
+          <p class="letter-figure-reference"><a href="assets/pdfs/figure1.pdf?v=20261216" target="_blank" rel="noopener">Figure 1 · Overview of the MICTer framework (PDF) <span aria-hidden="true">↗</span></a></p>
         </article>
       </section>
     </div>
@@ -356,7 +346,7 @@
           <button id="dialog-next" class="button secondary" type="button" aria-label="Next figure">Next →</button>
         </div>
         <button id="dialog-zoom" class="button secondary" type="button" aria-pressed="false">Zoom 150%</button>
-        <a id="dialog-pdf" class="button secondary" href="assets/pdfs/figure1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+        <a id="dialog-pdf" class="button secondary" href="assets/pdfs/figure1.pdf?v=20261216" target="_blank" rel="noopener">PDF ↗</a>
         <button id="close-dialog" class="button" type="button">Close ×</button>
       </div>
     </div>
@@ -365,6 +355,6 @@
     </div>
   </dialog>
 
-  <noscript><p class="noscript">Enable JavaScript for the interactive panels and figure tabs. <a href="assets/pdfs/figure1.pdf">Open Figure 1 (PDF)</a> or <a href="downloads/scMICTer_cover_letter.txt?v=20261201-2">read the cover letter</a>.</p></noscript>
+  <noscript><p class="noscript">Enable JavaScript for the interactive panels and figure tabs. <a href="assets/pdfs/figure1.pdf?v=20261216">Open Figure 1 (PDF)</a> or <a href="downloads/scMICTer_cover_letter.txt?v=20261201-2">read the cover letter</a>.</p></noscript>
 </body>
 </html>
